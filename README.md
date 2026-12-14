@@ -4,7 +4,7 @@ Web-based school management platform developed with Spring Boot for handling aca
 
 ## Overview
 
-Registro Elettronico Online is a full-stack web application designed to simulate a modern electronic school registry system.
+Eletrinic school is a full-stack web application designed to simulate a modern electronic school registry system.
 
 The platform supports multiple user roles with dedicated functionalities:
 
