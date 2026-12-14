@@ -26,21 +26,26 @@ The platform supports multiple user roles with dedicated functionalities:
 The project follows the MVC architectural pattern and focuses on backend-oriented enterprise development using Spring Boot technologies.
 
 ```
-src/main/java/christian/skillfactory/registro/
+src/main/
+├── java/christian/skillfactory/registro/
+│   ├── configuration/
+│   ├── controller/
+│   │   ├── admin/
+│   │   ├── professore/
+│   │   ├── presenza/
+│   │   ├── sanzione/
+│   │   ├── studente/
+│   │   └── voto/
+│   ├── model/
+│   ├── repository/
+│   ├── service/
+│   └── seed/
 │
-├── configuration/
-├── controller/
-│   ├── admin/
-│   ├── professore/
-│   ├── presenza/
-│   ├── sanzione/
-│   ├── studente/
-│   └── voto/
-│
-├── model/
-├── repository/
-├── service/
-└── seed/
+└── resources/
+    ├── static/
+    │   └── css/
+    └── templates/
+
 ```
 ---
 
